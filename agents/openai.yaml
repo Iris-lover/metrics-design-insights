@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metrics Design Insights"
+  short_description: "用实时竞品数据拆解指标并发现设计机会"
+  default_prompt: "使用 $metrics-design-insights 拆解业务核心指标，并从实时 Benchmark 中提出设计优化方向。"
